@@ -1,5 +1,6 @@
 # --- Secrets: never commit ---
 cloudflare.json
+tally.json
 *.secret.json
 .env
 .env.*

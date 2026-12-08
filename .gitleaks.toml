@@ -23,6 +23,11 @@ description = "Cloudflare credentials file must never be committed"
 path = '''(?i)cloudflare\.json$'''
 
 [[rules]]
+id = "tally-config-file"
+description = "Tally API credentials file must never be committed"
+path = '''(?i)tally\.json$'''
+
+[[rules]]
 id = "dotenv-file"
 description = ".env files must never be committed"
 path = '''(^|/)\.env(\.[\w-]+)?$'''

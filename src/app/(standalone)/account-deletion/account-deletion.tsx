@@ -102,7 +102,7 @@ export function AccountDeletion({ tallyFormId }: AccountDeletionProps) {
             role="dialog"
             aria-modal="true"
             aria-labelledby="account-deletion-title"
-            className="relative bg-white p-6 rounded-lg shadow-lg lg:w-[80%] w-full h-[600px] text-center m-3 flex flex-col focus:outline-none"
+            className="relative bg-white p-6 rounded-lg shadow-lg lg:w-[80%] w-full h-[min(700px,calc(100vh-1.5rem))] text-center m-3 flex flex-col focus:outline-none"
           >
             <button
               type="button"
