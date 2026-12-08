@@ -1,0 +1,13 @@
+.download-button-text {
+    font-size: 0.5rem;
+}
+/* Download banner background: small file on phones, larger on wide screens. */
+.download-banner {
+    background-image: url("/image/download-banner-mobile.webp");
+}
+
+@media (min-width: 1081px) {
+    .download-banner {
+        background-image: url("/image/download-banner.webp");
+    }
+}

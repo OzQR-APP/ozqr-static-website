@@ -1,0 +1,23 @@
+/* Subset of flag-icons (MIT, see /flags/LICENSE-flag-icons): only the two
+   flags the language picker shows, instead of the 113 KB full stylesheet. */
+.fi {
+    position: relative;
+    display: inline-block;
+    width: 1.333333em;
+    line-height: 1em;
+    background-size: contain;
+    background-position: 50%;
+    background-repeat: no-repeat;
+}
+.fi:before {
+    content: " ";
+}
+.fi.fis {
+    width: 1em;
+}
+.fi-au.fis {
+    background-image: url("/flags/au.svg");
+}
+.fi-ae.fis {
+    background-image: url("/flags/ae.svg");
+}

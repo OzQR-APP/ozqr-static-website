@@ -1,0 +1,20 @@
+[
+  {
+    "path": "acceptable-user-policy",
+    "strapiSlug": "acceptable_use_policy",
+    "title": "ACCEPTABLE USE POLICY",
+    "updatedAt": "2025-03-10"
+  },
+  {
+    "path": "privacy-policy",
+    "strapiSlug": "privacy_policy",
+    "title": "PRIVACY POLICY",
+    "updatedAt": "2025-03-27"
+  },
+  {
+    "path": "user-agreement",
+    "strapiSlug": "user_agreement",
+    "title": "USER AGREEMENT",
+    "updatedAt": "2025-03-10"
+  }
+]

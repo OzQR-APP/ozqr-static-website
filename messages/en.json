@@ -1,0 +1,25 @@
+{
+    "HomePage": {
+        "mainTitle1": "Download Now",
+        "mainTitle2": "Experience Seamless QR Payments in Australia",
+        "mainTitle3": "Quick, Secure & Convenient",
+        "downloadButtonApp1": "Download on the",
+        "downloadButtonApp2": "App Store",
+        "downloadButtonGoogle1": "GET IT ON",
+        "downloadButtonGoogle2": "Google Play"
+    },
+    "downloadApp": {
+        "p1": "Download Now",
+        "p2": "and make payments easy",
+        "downloadButtonApp1": "Download on the",
+        "downloadButtonApp2": "App Store",
+        "downloadButtonGoogle1": "GET IT ON",
+        "downloadButtonGoogle2": "Google Play"
+    },
+    "footer": {
+        "description": "OZQR is an innovative QR payments app launching in Australia, designed to empower customers with secure, seamless payments while enabling businesses to collect payments with minimal or no transaction costs. It bridges convenience and efficiency, benefiting both customers and businesses alike.",
+        "link1": "Acceptable Use Policy",
+        "link2": "Privacy Policy",
+        "link3": "User Agreement"
+    }
+}

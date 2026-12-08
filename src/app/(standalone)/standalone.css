@@ -1,0 +1,37 @@
+/*
+ * Minimal readable spacing for markdown rendered from the CMS. Tailwind's
+ * preflight strips list bullets and paragraph margins, which made long legal
+ * documents a single wall of text.
+ */
+.legal-content p,
+.legal-content ul,
+.legal-content ol {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.legal-content ul {
+    list-style: disc;
+    padding-inline-start: 1.5rem;
+}
+
+.legal-content ol {
+    list-style: decimal;
+    padding-inline-start: 1.5rem;
+}
+
+.legal-content li {
+    margin-bottom: 0.25rem;
+}
+
+.legal-content h1,
+.legal-content h2,
+.legal-content h3 {
+    font-weight: 700;
+    margin: 1.5rem 0 0.75rem;
+}
+
+.legal-content a {
+    color: #1e40af;
+    text-decoration: underline;
+}

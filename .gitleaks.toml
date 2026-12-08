@@ -1,0 +1,30 @@
+# Secret scanning for this PUBLIC repo. Extends gitleaks' default ruleset.
+[extend]
+useDefault = true
+
+[[rules]]
+id = "digitalocean-db-password"
+description = "DigitalOcean managed database password"
+regex = '''AVNS_[A-Za-z0-9_-]{10,}'''
+
+[[rules]]
+id = "postgres-url-with-password"
+description = "Postgres connection string with inline credentials"
+regex = '''postgres(?:ql)?://[^:\s]+:[^@\s]+@'''
+
+[[rules]]
+id = "generic-hex-key-32"
+description = "32-char hex API key (e.g. OpenCage)"
+regex = '''(?i)(?:key|token|secret)["'\s:=]{1,5}[0-9a-f]{32}\b'''
+
+[[rules]]
+id = "cloudflare-config-file"
+description = "Cloudflare credentials file must never be committed"
+path = '''(?i)cloudflare\.json$'''
+
+[[rules]]
+id = "dotenv-file"
+description = ".env files must never be committed"
+path = '''(^|/)\.env(\.[\w-]+)?$'''
+[rules.allowlist]
+paths = ['''\.env\.example$''']

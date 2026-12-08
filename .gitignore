@@ -1,0 +1,26 @@
+# --- Secrets: never commit ---
+cloudflare.json
+*.secret.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa*
+
+# --- Build / deps ---
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+playwright-report/
+test-results/
